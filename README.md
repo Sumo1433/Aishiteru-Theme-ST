@@ -6,7 +6,7 @@
 
 <p align="center">A dark Re:Zero theme for SillyTavern.</p>
 
-<p align="center"><img src="docs/images/badges.webp" alt="SillyTavern 1.19+ · Version 1.0.0 · PC | phone" width="410"></p>
+<p align="center"><img src="docs/images/badges.webp" alt="SillyTavern 1.19+ · Version 1.0.1 · PC | phone" width="410"></p>
 
 <p align="center"><a href="#install">Install</a> · <a href="#whats-inside">What's inside</a> · <a href="#animations">Animations</a> · <a href="#compatibility">Compatibility</a></p>
 

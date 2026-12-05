@@ -6,7 +6,7 @@
 
 <p align="center">Тёмная тема по Re:Zero для SillyTavern.</p>
 
-<p align="center"><img src="docs/images/badges.webp" alt="SillyTavern 1.19+ · Version 1.0.0 · PC | phone" width="410"></p>
+<p align="center"><img src="docs/images/badges.webp" alt="SillyTavern 1.19+ · Version 1.0.1 · PC | phone" width="410"></p>
 
 <p align="center"><a href="#установка">Установка</a> · <a href="#что-внутри">Что внутри</a> · <a href="#анимации">Анимации</a> · <a href="#совместимость">Совместимость</a></p>
 

@@ -4,9 +4,15 @@
 
 <p align="center">A dark Re:Zero theme for SillyTavern.</p>
 
-<p align="center"><img src="https://raw.githubusercontent.com/Sumo1433/Aishiteru-Theme-ST/ca7241af694e595245fc749265e3a57a7c7321c3/docs/images/badges.webp" alt="SillyTavern 1.19+ · Version 1.0.0 · PC | phone" width="410"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Sumo1433/Aishiteru-Theme-ST/ca7241af694e595245fc749265e3a57a7c7321c3/docs/images/badges.webp" alt="SillyTavern 1.19+ · Version 1.0.1 · PC | phone" width="410"></p>
 
 <p align="center"><a href="#install">Install</a> · <a href="#whats-inside">What's inside</a> · <a href="#animations">Animations</a> · <a href="#compatibility">Compatibility</a></p>
+
+## What's new in 1.0.1
+
+- **Local fonts.** PT Serif, Prata, Manrope and JetBrains Mono now ship with the theme instead of loading from Google Fonts. No more `@import` window during install, and the fonts work offline. Thanks to [Blackstareye](https://github.com/Blackstareye) for the pull request (#1)!
+- Font licenses (SIL OFL) added next to the fonts in `assets/fonts/`.
+- If the theme is already installed, it updates by itself.
 
 This is my first theme. I made it mostly for myself, for my own chats, and at some point I decided to share it.
 
@@ -85,15 +91,14 @@ You need SillyTavern 1.19 or newer. Works on PC and phone.
 
 1. In SillyTavern open **Extensions** → **Install extension**.
 2. Paste `https://github.com/Sumo1433/Aishiteru-Theme-ST` and press **Install**.
-3. A window will ask about `@import`. It's for Google Fonts, so confirm it.
-4. Press **F5**.
+3. Press **F5**.
 
 That's all. The extension uploads the backgrounds, imports the theme and applies it.
 
 <details>
 <summary>Manual install (from the archive)</summary>
 
-Download `Aishiteru-Theme-ST-v1.0.0.zip` at the bottom of this page and unpack it into `data/default-user/extensions/` so you get an `Aishiteru-Theme-ST` folder. Then press **F5**.
+Download `Aishiteru-Theme-ST-v1.0.1.zip` at the bottom of this page and unpack it into `data/default-user/extensions/` so you get an `Aishiteru-Theme-ST` folder. Then press **F5**.
 
 This way the theme won't update by itself. For automatic updates, use **Install extension**.
 
@@ -124,7 +129,7 @@ If something looks broken with another extension, write to me.
 
 - **Reduced motion.** All animations turn off if you enable Reduced Motion in SillyTavern or in your system settings.
 - **High contrast.** In forced colors mode everything stays usable. I also checked text contrast.
-- **Fonts.** PT Serif for reading, Prata for names, Manrope for the interface, JetBrains Mono for code. They load from Google Fonts. If they don't load, system fonts are used.
+- **Fonts.** PT Serif for reading, Prata for names, Manrope for the interface, JetBrains Mono for code. They come bundled with the theme, so nothing loads from Google and they work offline.
 - **Phone.** Everything above works on the phone too, including the animations.
 
 </details>

@@ -27,7 +27,7 @@ jobs:
         run: |
           git archive --format=zip --prefix=Aishiteru-Theme-ST/ \
             -o "Aishiteru-Theme-ST-${TAG}.zip" HEAD \
-            manifest.json index.js style.css frames.css icons.css motion.css \
+            manifest.json index.js style.css fonts.css frames.css icons.css motion.css \
             theme assets LICENSE README.md README.ru.md
 
       - name: Publish release
