@@ -87,8 +87,7 @@ You need SillyTavern 1.19 or newer. Works on PC and phone.
 
 1. In SillyTavern open **Extensions** → **Install extension**.
 2. Paste `https://github.com/Sumo1433/Aishiteru-Theme-ST` and press **Install**.
-3. A window will ask about `@import`. It's for Google Fonts, so confirm it.
-4. Press **F5**.
+3. Press **F5**.
 
 That's all. The extension uploads the backgrounds, imports the theme and applies it.
 
@@ -117,7 +116,7 @@ If something looks broken with another extension, write to me.
 
 - **Reduced motion.** All animations turn off if you enable Reduced Motion in SillyTavern or in your system settings.
 - **High contrast.** In forced colors mode everything stays usable. I also checked text contrast.
-- **Fonts.** PT Serif for reading, Prata for names, Manrope for the interface, JetBrains Mono for code. They load from Google Fonts. If they don't load, system fonts are used.
+- **Fonts.** PT Serif for reading, Prata for names, Manrope for the interface, JetBrains Mono for code. They come bundled with the theme, so nothing loads from Google and they work offline. All four are under the SIL Open Font License; the license texts are in `assets/fonts/`.
 - **Phone.** Everything above works on the phone too, including the animations.
 
 </details>

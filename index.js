@@ -360,13 +360,13 @@ async function install() {
             step(T(`   ⚠ Фон загружен, но не применился: выбери ${BG_DESKTOP} в меню Backgrounds.`, `   ⚠ The background uploaded but was not applied: pick ${BG_DESKTOP} in the Backgrounds menu.`));
         }
 
-        // 3. Theme: import through ST's importer (it shows a confirmation about Google Fonts @import).
+        // 3. Theme: import through ST's importer. Fonts are bundled with the extension, so there is no @import to confirm.
         if (!themeOption(THEME_NAME)) {
-            step(T('3/4 Импортирую тему… Подтверди окно про @import (это шрифты Google).', '3/4 Importing the theme… Confirm the @import window (those are Google Fonts).'));
+            step(T('3/4 Импортирую тему…', '3/4 Importing the theme…'));
             feedFileInput('#ui_preset_import_file', await bundledFile('theme/Aishiteru-Theme.json', 'Aishiteru-Theme.json', 'application/json'));
             // ST's handler clears the input in `finally`, whether the user confirmed, cancelled or it failed.
             await waitFor(() => inputDrained('#ui_preset_import_file'), 10 * 60 * 1000, 250);
-            if (!themeOption(THEME_NAME)) throw new Error(T('Тема не импортирована (окно подтверждения отменено или ошибка импорта).', 'The theme was not imported (the confirmation was cancelled or the import failed).'));
+            if (!themeOption(THEME_NAME)) throw new Error(T('Тема не импортирована (ошибка импорта).', 'The theme was not imported (the import failed).'));
         } else {
             step(T('3/4 Тема уже установлена, пропускаю импорт.', '3/4 The theme is already installed, skipping the import.'));
         }
